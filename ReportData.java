@@ -1,6 +1,6 @@
 /*
  * COM1321 Assignment 1
- * Student Number: 25001502
+ * Student Number: 26005636
  *
  * Data class for storing product information.
  */
